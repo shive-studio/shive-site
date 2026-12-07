@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#d8c6ae"/><stop offset=".48" stop-color="#eee3d2"/><stop offset="1" stop-color="#c5ad91"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#fff9ed" stop-opacity=".85"/><stop offset="1" stop-color="#fff9ed" stop-opacity="0"/></radialGradient>
+ <linearGradient id="stone" x2=".8" y2="1"><stop stop-color="#d8c8b3"/><stop offset="1" stop-color="#a99176"/></linearGradient>
+ <linearGradient id="soap" x2=".8" y2="1"><stop stop-color="#fff7e9"/><stop offset=".55" stop-color="#ead9bd"/><stop offset="1" stop-color="#cbb28e"/></linearGradient>
+ <linearGradient id="side" x2="1" y2="1"><stop stop-color="#c9b18f"/><stop offset="1" stop-color="#a88d6c"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="24"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<rect width="900" height="1100" fill="url(#bg)"/>
+<ellipse cx="570" cy="210" rx="440" ry="370" fill="url(#glow)"/>
+<path d="M0 0 Q210 100 390 0 M0 180 Q200 210 430 100" fill="none" stroke="#fff5e5" stroke-opacity=".23" stroke-width="65" filter="url(#soft)"/>
+<!-- botanical stems -->
+<g fill="none" stroke="#88785f" stroke-width="4" stroke-linecap="round" opacity=".8">
+ <path d="M-25 20 Q105 190 135 420 Q165 550 95 690"/>
+ <path d="M20 95 Q180 170 260 360 Q310 465 320 560"/>
+ <path d="M80 210 Q210 235 355 260"/>
+ <path d="M105 325 Q225 350 280 450"/>
+ <path d="M130 430 Q45 500 8 620"/>
+ <path d="M170 185 Q80 100 60 15"/>
+</g>
+<g fill="#fbf5e9" stroke="#d9c8ac" stroke-width="2">
+ <g id="flower"><circle r="13"/><circle cx="-17" cy="-3" r="12"/><circle cx="15" cy="-7" r="12"/><circle cx="-8" cy="15" r="12"/><circle cx="10" cy="14" r="12"/><circle r="4" fill="#d2b88e" stroke="none"/></g>
+ <use href="#flower" x="30" y="45"/><use href="#flower" x="70" y="115"/><use href="#flower" x="130" y="185"/><use href="#flower" x="195" y="245"/><use href="#flower" x="265" y="295"/><use href="#flower" x="315" y="360"/><use href="#flower" x="170" y="385"/><use href="#flower" x="105" y="495"/><use href="#flower" x="45" y="590"/><use href="#flower" x="245" y="465"/><use href="#flower" x="345" y="255"/><use href="#flower" x="225" y="120"/>
+</g>
+<!-- soft fabric -->
+<path d="M0 770 Q130 715 220 790 Q310 865 250 1100 H0Z" fill="#f3eadc"/>
+<path d="M0 825 Q120 780 200 855 Q255 920 195 1100" fill="none" stroke="#d8c8b4" stroke-width="17" opacity=".55"/>
+<path d="M0 870 Q110 825 185 900 Q225 950 170 1100" fill="none" stroke="#fffaf0" stroke-width="9" opacity=".7"/>
+<!-- stone plinth -->
+<path d="M170 830 L900 760 L900 1000 L235 1100 L120 1010Z" fill="url(#stone)"/>
+<path d="M170 830 L900 760" stroke="#f8eddb" stroke-width="7" opacity=".7"/>
+<path d="M200 930 Q450 900 900 825 M235 1025 Q550 975 900 920" fill="none" stroke="#8f7960" stroke-width="3" opacity=".16"/>
+<!-- shadow and soap -->
+<ellipse cx="545" cy="825" rx="360" ry="110" fill="#584632" opacity=".3" filter="url(#shadow)"/>
+<path d="M205 560 Q205 520 248 510 L735 455 Q790 450 810 490 L835 800 Q838 840 800 852 L305 930 Q258 936 242 895Z" fill="url(#side)"/>
+<path d="M180 535 Q180 495 224 486 L724 430 Q770 426 792 466 L815 760 Q820 802 778 814 L270 890 Q225 896 210 854Z" fill="url(#soap)" stroke="#fff8eb" stroke-width="7"/>
+<path d="M202 540 Q205 515 235 510 L730 456" fill="none" stroke="#fffdf5" stroke-width="9" opacity=".6"/>
+<path d="M220 855 Q240 880 275 875 L780 800" fill="none" stroke="#b99f7d" stroke-width="5" opacity=".25"/>
+<text x="510" y="680" text-anchor="middle" fill="#9b7952" font-family="Arial,sans-serif" font-size="66" letter-spacing="25" opacity=".92">SHIVE</text>
+<text x="510" y="680" text-anchor="middle" fill="#fff5e4" font-family="Arial,sans-serif" font-size="66" letter-spacing="25" opacity=".28" dx="-2" dy="-2">SHIVE</text>
+<path d="M0 0 H900 V1100 H0Z" fill="none" stroke="#fff8ed" stroke-opacity=".15" stroke-width="22"/>
+</svg>
