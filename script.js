@@ -1,8 +1,8 @@
 const products=[
-{id:"gingerbread",name:"Turtă dulce",desc:"Săpun decorativ · 45 g",price:19.99,emoji:"♟",tone:"sand",tag:"BESTSELLER"},
+{id:"gingerbread",name:"Turtă dulce",desc:"Săpun decorativ · 45 g",price:19.99,emoji:"✧",tone:"sand",tag:"BESTSELLER"},
 {id:"snowflake",name:"Fulg de nea",desc:"Săpun decorativ · 45 g",price:19.99,emoji:"❄",tone:"stone",tag:"LIMITED"},
-{id:"tree",name:"Brad de Crăciun",desc:"Săpun decorativ · 45 g",price:19.99,emoji:"♠",tone:"sage",tag:"SEASONAL"},
-{id:"snowman",name:"Om de zăpadă",desc:"Săpun decorativ · 45 g",price:19.99,emoji:"☃",tone:"rose",tag:"NEW"}];
+{id:"tree",name:"Brad de Crăciun",desc:"Săpun decorativ · 45 g",price:19.99,emoji:"✳",tone:"sage",tag:"SEASONAL"},
+{id:"snowman",name:"Om de zăpadă",desc:"Săpun decorativ · 45 g",price:19.99,emoji:"◌",tone:"rose",tag:"NEW"}];
 const WHATSAPP_NUMBER="40750212494";const cart={};const $=s=>document.querySelector(s);const money=n=>n.toLocaleString("ro-RO",{style:"currency",currency:"RON"});
 $("#products").innerHTML=products.map(p=>`<article><div class="product-image ${p.tone}"><span class="product-tag">${p.tag}</span><div class="shape">${p.emoji}</div></div><div class="product-info"><h3>${p.name}</h3><p>${p.desc}</p><div class="buy"><b>${money(p.price)}</b><button class="add" data-add="${p.id}">ADAUGĂ +</button></div></div></article>`).join("");
 function render(){const items=Object.entries(cart).filter(([,q])=>q>0);$("#cart-count").textContent=items.reduce((s,[,q])=>s+q,0);$("#cart-items").innerHTML=items.length?items.map(([id,q])=>{let p=products.find(x=>x.id===id);return `<div class="cart-line"><div><strong>${p.name}</strong><small>${money(p.price)} / buc.</small></div><div class="qty"><button data-change="${id}" data-delta="-1">−</button>${q}<button data-change="${id}" data-delta="1">+</button></div></div>`}).join(""):"<p>Coșul este momentan gol.</p>";$("#cart-total").textContent=money(items.reduce((s,[id,q])=>s+products.find(p=>p.id===id).price*q,0));$("#checkout").disabled=!items.length;}
