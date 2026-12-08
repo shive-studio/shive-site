@@ -1,22 +1,41 @@
 <!doctype html>
 <html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f0e8"><meta name="description" content="SHIVE — săpunuri artizanale create în loturi mici."><title>SHIVE — Handmade Soap Studio</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=7"></head>
 <body><div class="announcement">COLECȚIA DE SĂRBĂTORI · LOT MIC, REALIZAT MANUAL</div><header><a class="logo" href="#">SHIVE<span>®</span></a><nav><a href="#collection">Colecție</a><a href="#about">Poveste</a><a href="#contact">Contact</a></nav><button id="open-cart">COȘ <b id="cart-count">0</b></button></header>
-<main><section class="hero"><div class="hero-copy"><p class="eyebrow">HANDCRAFTED SOAP STUDIO</p><h1>Un moment<br><em>doar al tău.</em></h1><p class="lead">Săpunuri create în loturi mici, cu grijă pentru detalii și pentru micile ritualuri care fac o zi mai frumoasă.</p><a class="button" href="#collection">DESCOPERĂ COLECȚIA ↗</a></div><div class="hero-art" aria-hidden="true">
-  <div class="hero-still-life">
-    <div class="still-halo"></div>
-    <div class="still-surface"></div>
-    <div class="soap-bar soap-back"></div>
-    <div class="soap-bar soap-middle"></div>
-    <div class="soap-bar soap-front"><span>SHIVE</span><small>HANDMADE</small></div>
-    <svg class="botanical" viewBox="0 0 220 330" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M25 310C63 249 92 179 106 26" stroke="#7D826D" stroke-width="1.5" stroke-linecap="round"/>
-      <path d="M68 215C25 204 13 171 18 143C51 150 73 174 68 215Z" stroke="#7D826D" stroke-width="1.3"/>
-      <path d="M82 170C125 158 145 125 142 94C109 102 87 129 82 170Z" stroke="#7D826D" stroke-width="1.3"/>
-      <path d="M94 118C56 103 47 73 57 47C87 62 101 87 94 118Z" stroke="#7D826D" stroke-width="1.3"/>
-      <path d="M105 75C137 61 149 37 143 14C119 24 105 45 105 75Z" stroke="#7D826D" stroke-width="1.3"/>
-    </svg>
-    <span class="still-note">THE ART OF SLOW LIVING</span>
-  </div>
+<main><section class="hero"><div class="hero-copy"><p class="eyebrow">HANDCRAFTED SOAP STUDIO</p><h1>Un moment<br><em>doar al tău.</em></h1><p class="lead">Săpunuri create în loturi mici, cu grijă pentru detalii și pentru micile ritualuri care fac o zi mai frumoasă.</p><a class="button" href="#collection">DESCOPERĂ COLECȚIA ↗</a></div><div class="hero-art" aria-label="Ilustrație detaliată cu o mână care ține un săpun artizanal">
+<svg class="hand-soap-illustration" viewBox="0 0 620 650" role="img" aria-labelledby="handTitle" xmlns="http://www.w3.org/2000/svg">
+<title id="handTitle">O mână ține un săpun artizanal SHIVE</title>
+<defs>
+ <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2d5b9"/><stop offset=".48" stop-color="#d9aa87"/><stop offset="1" stop-color="#b98163"/></linearGradient>
+ <linearGradient id="skinLight" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#f8dfc7"/><stop offset="1" stop-color="#d5a181"/></linearGradient>
+ <linearGradient id="soap" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaf0"/><stop offset=".55" stop-color="#e9ddca"/><stop offset="1" stop-color="#cfc0aa"/></linearGradient>
+ <linearGradient id="soapSide" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9cbb7"/><stop offset="1" stop-color="#b8a78f"/></linearGradient>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="13"/></filter>
+ </defs>
+ <ellipse cx="314" cy="544" rx="190" ry="36" fill="#655c4d" opacity=".14" filter="url(#shadow)"/>
+ <circle cx="310" cy="300" r="248" fill="#f3eee4"/>
+ <circle cx="310" cy="300" r="222" fill="none" stroke="#ded8ca" stroke-width="1"/>
+ <!-- wrist and palm -->
+ <path d="M225 650c10-55 13-91 2-130-13-47-35-82-32-127 2-35 22-62 48-69 27-7 48 13 57 42l27 81c-2-42-5-90 4-124 7-27 31-37 52-28 19 8 24 28 24 52l5 87c8-41 17-70 39-78 20-8 42 5 45 27 3 22-9 58-17 86 16-25 34-41 54-34 21 7 26 27 15 50-16 33-44 66-60 105-16 38-18 77-11 110z" fill="url(#skin)" stroke="#b98467" stroke-width="2"/>
+ <!-- thumb curling across soap -->
+ <path d="M207 393c-34-23-61-48-79-78-15-25-10-49 10-60 20-11 40 1 57 21l63 69c19 21 27 43 14 61-15 20-41 8-65-13z" fill="url(#skinLight)" stroke="#b98467" stroke-width="2"/>
+ <!-- soap bar -->
+ <g transform="rotate(-8 315 280)">
+  <rect x="177" y="188" width="270" height="210" rx="28" fill="#827867" opacity=".17" filter="url(#shadow)"/>
+  <path d="M190 202q0-20 22-24l218-1q19 1 20 21l-1 178q-1 21-22 22l-216 1q-20-2-21-22z" fill="url(#soap)" stroke="#c9bba7" stroke-width="2"/>
+  <path d="M190 224q0-23 23-25l216-1q20 0 21 22v-18q-1-20-20-21l-218 1q-22 4-22 24z" fill="#fffdf7" opacity=".8"/>
+  <path d="M215 370q110 13 210-1" fill="none" stroke="#c7b9a5" stroke-width="2" opacity=".6"/>
+  <text x="325" y="290" text-anchor="middle" fill="#8d8879" font-family="Georgia,serif" font-size="29" letter-spacing="7">SHIVE</text>
+  <text x="325" y="319" text-anchor="middle" fill="#aaa18f" font-family="Arial,sans-serif" font-size="9" letter-spacing="4">HANDMADE SOAP</text>
+  <path d="M214 214q4-12 20-13" stroke="#fff" stroke-width="3" opacity=".7" fill="none" stroke-linecap="round"/>
+ </g>
+ <!-- fingers resting over the soap edge -->
+ <path d="M411 202c27-18 52-18 68-3 15 15 7 36-12 52l-39 34c-16 14-34 15-46 1-13-15-4-33 10-48z" fill="url(#skinLight)" stroke="#b98467" stroke-width="2"/>
+ <path d="M438 283c28-14 54-9 64 9 10 18-3 36-23 49l-43 27c-19 12-37 8-45-8-8-17 3-32 21-45z" fill="url(#skin)" stroke="#b98467" stroke-width="2"/>
+ <!-- subtle natural creases and nails -->
+ <path d="M115 269q18 17 34 31M130 253q15 10 25 24M446 222q15-9 25 2M462 302q15-8 25 4M454 370q14-7 23 3M250 480q18 9 32 2M365 475q17 8 31 1" fill="none" stroke="#a97058" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+ <path d="M116 255q11-10 23 2 7 9 2 19-16-2-25-21zM461 213q11-8 20 1 5 8-1 15-13-2-19-16zM484 296q11-7 19 2 4 8-3 14-12-3-16-16z" fill="#f5d9c4" stroke="#c28f72" stroke-width="1.2"/>
+ <path d="M190 540c42 20 84 27 126 21" fill="none" stroke="#f6ddc7" stroke-width="5" opacity=".35" stroke-linecap="round"/>
+</svg>
 </div></section>
 <div class="strip">LOTURI MICI　 ✳　 DETALII ATENT LUCRATE　 ✳　 UN CADOU PENTRU TINE</div>
 <section class="section" id="collection"><div class="heading"><div><p class="eyebrow">THE FIRST EDITION</p><h2>Colecția de sărbători</h2></div><p>Forme festive, texturi delicate și un strop de magie în rutina de zi cu zi.</p></div><div id="products" class="products"></div></section>
